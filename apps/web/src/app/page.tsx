@@ -3,6 +3,8 @@ const coreAreas = [
   "Usuarios y permisos",
   "Clientes",
   "Proyectos",
+  "Medidas",
+  "Cotizaciones",
   "Productos configurables",
   "Motor de reglas",
   "Workflow",

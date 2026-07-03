@@ -4,6 +4,8 @@ export const coreModules = [
   "identity-access",
   "customers",
   "projects",
+  "measurements",
+  "quotes",
   "configurable-products",
   "rule-engine",
   "workflow",
@@ -17,6 +19,8 @@ export * from "./domain/tenancy";
 export * from "./domain/organizations";
 export * from "./domain/identity-access";
 export * from "./domain/customers";
+export * from "./domain/measurements";
+export * from "./domain/quotes";
 export * from "./domain/configurable-products";
 export * from "./domain/rule-engine";
 export * from "./domain/industry-template";
