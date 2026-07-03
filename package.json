@@ -1,0 +1,19 @@
+{
+  "name": "casa-viva-erp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ERP SaaS multi-tenant para productos personalizados fabricados bajo pedido.",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.base.json --noEmit",
+    "api:dev": "npm run dev -w @casa-viva/api",
+    "web:dev": "npm run dev -w @casa-viva/web"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
