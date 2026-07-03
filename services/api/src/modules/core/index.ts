@@ -15,6 +15,8 @@ export type CoreModule = (typeof coreModules)[number];
 
 export * from "./domain/tenancy";
 export * from "./domain/organizations";
+export * from "./domain/identity-access";
+export * from "./domain/customers";
 export * from "./domain/configurable-products";
 export * from "./domain/rule-engine";
 export * from "./domain/industry-template";
