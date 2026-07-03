@@ -5,6 +5,7 @@ const coreAreas = [
   "Proyectos",
   "Medidas",
   "Cotizaciones",
+  "Produccion",
   "Productos configurables",
   "Motor de reglas",
   "Workflow",
